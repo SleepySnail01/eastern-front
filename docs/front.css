@@ -85,6 +85,18 @@ body:has(dialog[open]){overflow:hidden}
 .requirements h3{margin-bottom:16px}
 .requirements a{gap:16px;justify-content:space-between;padding:10px 0;color:var(--light);border-top:1px solid var(--rule);font-weight:600}
 .requirements a:hover{color:white}
+.requirements small{display:block;margin-top:3px;line-height:1.45;font-weight:400}
+#maps p,.attribution{font-size:14px}
+#credits{border-bottom:1px solid var(--rule)}
+#credits p a,.authors dt a{color:var(--light)}
+.attribution{color:var(--muted)}
+.authors{margin:0}
+.authors dt{border-top:1px solid var(--rule);padding-top:13px;font-size:15px}
+.authors dt a{font-weight:650;font-size:17px}
+.authors dd{margin:3px 0 16px}
+.authors dd:last-child{margin-bottom:0}
+.authors dd a{color:var(--text);text-decoration-color:#7390a8}
+#credits a:hover{color:var(--accent)}
 .steps{padding-top:2px}
 details{border-top:1px solid #475e71}
 details:last-child{border-bottom:1px solid #475e71}

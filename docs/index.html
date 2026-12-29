@@ -35,7 +35,7 @@
     <div class="wrap bar">
       <a class="brand" href="#top"><img src="assets/badge.svg" width="36" height="39" alt="">Eastern Front</a>
       <nav id="links" aria-label="Main">
-        <a href="#campaign">Campaign</a><a href="#install">Installation</a><a href="#updates">Updates</a><a href="#feedback">Feedback</a>
+        <a href="#campaign">Campaign</a><a href="#install">Installation</a><a href="#updates">Updates</a><a href="#feedback">Feedback</a><a href="#credits">Credits</a>
       </nav>
       <a class="external" href="https://github.com/SleepySnail01/eastern-front">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
       <button type="button" class="menu" aria-controls="links" aria-expanded="false" aria-label="Menu" hidden><span></span><span></span><span></span></button>
@@ -88,6 +88,12 @@
             <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2897299509">West-81 <svg aria-hidden="true"><use href="#out"/></svg></a>
             <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3261086933">Code-X <svg aria-hidden="true"><use href="#out"/></svg></a>
           </div>
+          <div class="requirements" id="maps">
+            <h3>Optional Workshop maps</h3>
+            <p>Start with 45 battlefields. Add either map or both for a total of 47.</p>
+            <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3837516020"><span>Hostomel Airport<small>Eastern Europe Conflict Map [Code:X]</small></span><svg aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3649366824"><span>Szumowo<small>Bialystok sector</small></span><svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
         </div>
         <div class="steps">
           <details open><summary><small>01</small>Prepare the game</summary>
@@ -104,13 +110,19 @@
           <details><summary><small>03</small>Connect your profile</summary>
             <p>In <strong>Connection</strong>, choose the correct game profile. Install or update the local mod and review the mod order. Use <strong>Back up &amp; apply</strong> if needed.</p>
             <p class="order">West-81 → Code-X → eastern_front</p>
-            <p>Leave Code:X AI Overhaul and the standalone Szumowo mod disabled. For optional maps or vehicle packs, see the <a href="https://github.com/SleepySnail01/eastern-front/releases/tag/v0.21.0">release notes</a>.</p>
+            <p>Keep Code:X AI Overhaul and Eastern Europe Skirmish disabled. On game version 1.069.0 only, the optional <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3847845100">Russian Advanced Vehicles</a> pack goes directly after Code-X.</p>
           </details>
-          <details><summary><small>04</small>Play your first battle</summary>
+          <details open><summary><small>04</small>Add optional maps</summary>
+            <p>Subscribe to the <a href="#maps">maps you want</a> on the game drive. Keep them installed. Close the game and editor, then open <strong>Connection</strong> before starting your campaign.</p>
+            <p><strong>Hostomel Airport</strong> — Choose <strong>Install full Hostomel</strong>. Keep <strong>EASTERN EUROPE MAP</strong> active immediately before <strong>eastern_front</strong>. Leave the separate Skirmish pack off.</p>
+            <p><strong>Szumowo</strong> — Choose <strong>Install Szumowo</strong>. Leave the standalone mod <strong>disabled</strong>. Eastern Front uses the local terrain for Bialystok without changing the load order.</p>
+            <p>Both maps apply on the first battlefield assignment in their sector. Existing assignments stay in place. In co-op, match both map settings on both PCs.</p>
+          </details>
+          <details><summary><small>05</small>Play your first battle</summary>
             <p>Start a new <strong>Operational map</strong> campaign. Choose Ukraine or Russia, complete mobilization and deploy your forces.</p>
             <p>Export with Gates of Hell closed. Open the named Conquest save and play one battle. Return to Conquest and save under the same name. Close the game and import the result in Eastern Front before launching the game again.</p>
           </details>
-          <details><summary><small>05</small>Set up two-player co-op</summary>
+          <details><summary><small>06</small>Set up two-player co-op</summary>
             <p>Match the game version, companion build, map options and Workshop items on both computers. Connect over a private LAN or compatible VPN. Split brigade command or share the whole force.</p>
             <p>The host exports and imports each battle. Before every battle, the guest selects <strong>Sync and verify</strong> while the game is closed on both PCs. Wait for the check to pass. Use the in-game Steam lobby to invite the guest. Full instructions are in <strong>CO-OP.txt</strong>.</p>
           </details>
@@ -157,6 +169,27 @@
         </form>
         <noscript>Email the team with your build number, game mode, a short summary and steps to reproduce the issue.</noscript>
       </div>
+    </section>
+    <section id="credits" class="wrap section two" aria-labelledby="credits-heading">
+      <div>
+        <div class="eyebrow"><i></i>Community</div>
+        <h2 id="credits-heading">Mod credits</h2>
+        <p>Eastern Front adds the strategic campaign and Conquest mission layouts. The original mod teams created the units, systems and terrain that bring the battles to life.</p>
+        <p>Special thanks to <a href="https://steamcommunity.com/id/TheAmazingDavey">TheAmazingDave</a> for <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3717998771">Gates of Europa</a>, the inspiration for linking a strategic map with battles in Gates of Hell.</p>
+        <p class="attribution">Photo, voice and map data credits are in CREDITS.md inside the ZIP.</p>
+      </div>
+      <dl class="authors">
+        <dt><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2897299509">West-81</a> · Combat systems</dt>
+        <dd><a href="https://steamcommunity.com/id/cosalcea">Cosalcea</a>, <a href="https://steamcommunity.com/profiles/76561198291233158">ordos</a> and <a href="https://steamcommunity.com/id/REBORN1931">爱丽丝</a></dd>
+        <dt><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3261086933">Code:X</a> · Factions, units and equipment</dt>
+        <dd><a href="https://steamcommunity.com/profiles/76561198151027111">ArisuZZZ</a>, <a href="https://steamcommunity.com/id/TheStincmeaners">Principle Louis</a> and <a href="https://steamcommunity.com/profiles/76561199097462427">Trofa</a></dd>
+        <dt><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3837516020">Eastern Europe Conflict Map [Code:X]</a> · Hostomel terrain</dt>
+        <dd><a href="https://steamcommunity.com/id/Schwienyy">chudson (Schwienyy)</a> and <a href="https://steamcommunity.com/profiles/76561199680486027">Executio</a>. The pack also credits <a href="https://steamcommunity.com/profiles/76561199097462427">Trofa</a> for assets from <em>Operation Storm from the East</em>.</dd>
+        <dt><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3649366824">Szumowo</a> · Original Polish battlefield</dt>
+        <dd><a href="https://steamcommunity.com/profiles/76561198040880584">Medibar</a></dd>
+        <dt><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3847845100">Code:X – Russian Advanced Vehicles</a> · Optional vehicle pack</dt>
+        <dd>Steam profile <a href="https://steamcommunity.com/id/Aced1a777">Aced1a777</a></dd>
+      </dl>
     </section>
   </main>
   <footer class="wrap">

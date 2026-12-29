@@ -14,6 +14,30 @@ Plan a turn-based campaign in Eastern Front and command its battles in **Call to
 
 NATO is available as a preview. Full NATO diplomacy and warfare are planned after testing the core mechanics.
 
+## Optional maps
+
+The standard campaign includes 45 battlefields. Install either map or both for a total of 47. Subscribe on the game drive and keep the downloads installed. Close Gates of Hell and its editor, then open **Connection** before the first battle in the sector.
+
+| Sector | Workshop download | In Connection | In the game’s mod manager |
+|---|---|---|---|
+| Hostomel | [Eastern Europe Conflict Map [Code:X]](https://steamcommunity.com/sharedfiles/filedetails/?id=3837516020) | **Install full Hostomel** | Enable **EASTERN EUROPE MAP** immediately before `eastern_front`. Keep Eastern Europe Skirmish off. |
+| Bialystok | [Szumowo](https://steamcommunity.com/sharedfiles/filedetails/?id=3649366824) | **Install Szumowo** | Keep **Szumowo disabled**. The companion links the local terrain. |
+
+Existing battlefield assignments stay in place. Both co-op players must install the same map options. On game version 1.069.0 only, the optional **Russian Advanced Vehicles** pack goes directly after Code-X.
+
+## Mod credits
+
+Eastern Front adds the campaign and Conquest mission layouts. Thank you to the creators of the original mods and maps.
+
+- [West-81](https://steamcommunity.com/sharedfiles/filedetails/?id=2897299509) — Cosalcea, ordos and 爱丽丝 for the underlying combat systems.
+- [Code:X](https://steamcommunity.com/sharedfiles/filedetails/?id=3261086933) — ArisuZZZ, Principle Louis and Trofa for the factions, formations and equipment.
+- [Eastern Europe Conflict Map [Code:X]](https://steamcommunity.com/sharedfiles/filedetails/?id=3837516020) — chudson (Schwienyy) and Executio for the map pack used for Hostomel Airport. The pack credits Trofa for assets from *Operation Storm from the East*.
+- [Szumowo](https://steamcommunity.com/sharedfiles/filedetails/?id=3649366824) — Medibar for the original Polish battlefield used in Bialystok.
+- [Code:X – Russian Advanced Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=3847845100) — Steam profile [Aced1a777](https://steamcommunity.com/id/Aced1a777) for the optional vehicles.
+- [Gates of Europa](https://steamcommunity.com/sharedfiles/filedetails/?id=3717998771) — TheAmazingDave for the inspiration to connect a strategic campaign with tactical battles.
+
+[Visit the creators’ Steam profiles](https://sleepysnail01.github.io/eastern-front/#credits). The player ZIP also includes photo, voice and map data credits in `CREDITS.md`.
+
 ## Playtest feedback
 
 Send a private email to [EasternFront2022@gmail.com](mailto:EasternFront2022@gmail.com). Include the version, mode and steps to reproduce the issue. Leave out personal data, unedited logs and invitation codes. The campaign sends no reports automatically.
