@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1925">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>Eastern Front — Strategic campaign for Gates of Hell</title>
+  <meta name="description" content="Download the Eastern Front public playtest for Windows. Plan a campaign solo or in co-op, fight in Gates of Hell and bring survivors back to your brigades.">
+  <link rel="canonical" href="https://sleepysnail01.github.io/eastern-front/">
+  <meta property="og:url" content="https://sleepysnail01.github.io/eastern-front/">
+  <meta property="og:title" content="Eastern Front · Public playtest">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="A persistent campaign for Call to Arms – Gates of Hell: Ostfront. Play solo or share command with a friend.">
+  <meta property="og:image" content="https://sleepysnail01.github.io/eastern-front/assets/cover.jpg">
+  <meta property="og:image:alt" content="Eastern Front cover with a tank at sunset">
+  <link rel="icon" href="assets/badge.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/barlow-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/field.webp" as="image">
+  <link rel="stylesheet" href="front.css">
+  <script src="front.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="envelope" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="1"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  </svg>
+  <header id="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/badge.svg" width="36" height="39" alt="">Eastern Front</a>
+      <nav id="links" aria-label="Main">
+        <a href="#campaign">Campaign</a><a href="#install">Installation</a><a href="#updates">Updates</a><a href="#feedback">Feedback</a>
+      </nav>
+      <a class="external" href="https://github.com/SleepySnail01/eastern-front">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <button type="button" class="menu" aria-controls="links" aria-expanded="false" aria-label="Menu" hidden><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="landscape"></div>
+      <div class="wrap">
+        <div class="eyebrow"><i></i>Public playtest <span class="version">v0.21.0</span></div>
+        <h1 id="title">Eastern<br>Front</h1>
+        <p>A turn-based campaign for <strong>Call to Arms – Gates of Hell: Ostfront</strong>. Lead your brigades solo or share command in two-player co-op.</p>
+        <div class="actions">
+          <a class="primary" id="get-build" href="https://github.com/SleepySnail01/eastern-front/releases/download/v0.21.0/Eastern-Front-0.21.0-Windows-x64.zip"><svg aria-hidden="true"><use href="#download"/></svg>Download for Windows</a>
+          <a class="outline" href="#install">Install guide <svg aria-hidden="true"><use href="#next"/></svg></a>
+        </div>
+        <p class="meta">Windows x64 <b>·</b> 129 MB <b>·</b> <a href="https://github.com/SleepySnail01/eastern-front/releases/download/v0.21.0/Eastern-Front-0.21.0-Windows-x64.zip.sha256" aria-label="Download SHA-256 checksum">SHA-256</a></p>
+      </div>
+    </section>
+    <section id="campaign" class="wrap section gallery" aria-labelledby="tour">
+      <div class="gallery-text">
+        <div class="eyebrow"><i></i>Campaign overview</div>
+        <h2 id="tour">Inside the campaign</h2>
+        <p>Plan on the map, then fight the battle in Conquest. Every formation you lose changes what you can bring to the next fight.</p>
+        <div id="tour-controls" aria-label="Campaign screenshots" role="group">
+          <button type="button" data-view="campaign" aria-pressed="true"><small>01</small>Operational map</button>
+          <button type="button" data-view="squads" aria-pressed="false"><small>02</small>Squad designer</button>
+          <button type="button" data-view="research" aria-pressed="false"><small>03</small>Research</button>
+          <button type="button" data-view="air" aria-pressed="false"><small>04</small>Air operations</button>
+          <button type="button" data-view="brigades" aria-pressed="false"><small>05</small>Brigade types</button>
+        </div>
+      </div>
+      <figure>
+        <a id="open-shot" href="assets/campaign.webp" aria-label="Enlarge campaign screenshot">
+          <img id="shot" src="assets/campaign.webp" width="1366" height="768" alt="A mechanized brigade selected on the operational map near Pokrovsk">
+          <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
+        </a>
+        <figcaption><span id="caption" aria-live="polite">Coordinate brigades across 120 sectors. Choose who leads the attack and who stays behind.</span><small>Public playtest · 0.21.0</small></figcaption>
+      </figure>
+      <dialog id="viewer" aria-label="Expanded screenshot"><button type="button" aria-label="Close screenshot" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button><img alt="" id="big-shot"></dialog>
+    </section>
+    <section id="install" class="band">
+      <div class="wrap section two">
+        <div>
+          <div class="eyebrow"><i></i>First launch</div>
+          <h2>Installation</h2>
+          <p>Use a fresh campaign for this playtest. Finish and import any pending battle in the version that exported it.</p>
+          <div class="requirements">
+            <h3>Required Workshop items</h3>
+            <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2897299509">West-81 <svg aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3261086933">Code-X <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+        </div>
+        <div class="steps">
+          <details open><summary><small>01</small>Prepare the game</summary>
+            <p>Install <strong>Call to Arms – Gates of Hell: Ostfront</strong> on Steam. Use version 1.068.0 or 1.069.0. Launch it once to create a profile, then close the game and editor.</p>
+            <p>Subscribe to both required Workshop items in the same Steam library as the game. Wait for both downloads to finish. The companion needs Windows x64 and the <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2 Runtime</a>.</p>
+          </details>
+          <details><summary><small>02</small>Verify and extract the ZIP</summary>
+            <p>Get the <a href="#get-build">Windows archive</a>. This playtest build is unsigned. Check the SHA-256 before running it. In PowerShell, open your download folder and run</p>
+            <code>Get-FileHash .\Eastern-Front-0.21.0-Windows-x64.zip -Algorithm SHA256</code>
+            <p>Compare the result with this checksum. Letter case does not matter.</p>
+            <code class="digest">e2780143e63c804d3117d7c623beff489504a2e7b2de8cb1c9e0a5778b6aca73</code>
+            <p>If it matches, extract the entire ZIP into a new folder. Read <strong>START-HERE.txt</strong> and run <strong>EasternFront.exe</strong>.</p>
+          </details>
+          <details><summary><small>03</small>Connect your profile</summary>
+            <p>In <strong>Connection</strong>, choose the correct game profile. Install or update the local mod and review the mod order. Use <strong>Back up &amp; apply</strong> if needed.</p>
+            <p class="order">West-81 → Code-X → eastern_front</p>
+            <p>Leave Code:X AI Overhaul and the standalone Szumowo mod disabled. For optional maps or vehicle packs, see the <a href="https://github.com/SleepySnail01/eastern-front/releases/tag/v0.21.0">release notes</a>.</p>
+          </details>
+          <details><summary><small>04</small>Play your first battle</summary>
+            <p>Start a new <strong>Operational map</strong> campaign. Choose Ukraine or Russia, complete mobilization and deploy your forces.</p>
+            <p>Export with Gates of Hell closed. Open the named Conquest save and play one battle. Return to Conquest and save under the same name. Close the game and import the result in Eastern Front before launching the game again.</p>
+          </details>
+          <details><summary><small>05</small>Set up two-player co-op</summary>
+            <p>Match the game version, companion build, map options and Workshop items on both computers. Connect over a private LAN or compatible VPN. Split brigade command or share the whole force.</p>
+            <p>The host exports and imports each battle. Before every battle, the guest selects <strong>Sync and verify</strong> while the game is closed on both PCs. Wait for the check to pass. Use the in-game Steam lobby to invite the guest. Full instructions are in <strong>CO-OP.txt</strong>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="updates" class="wrap section two">
+      <div>
+        <div class="eyebrow"><i></i>Changelog</div>
+        <h2>Playtest 0.21.0</h2>
+        <p>Each committed AI formation can deploy once. Watch how often infantry, armour and artillery arrive together. Mission garrisons still have a separate roster.</p>
+        <a class="inline" href="https://github.com/SleepySnail01/eastern-front/releases">All releases <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <div class="notes">
+        <h3>Economy and research</h3>
+        <p>Every faction receives a 75% bonus to Materials income. You can run three ground projects and two air projects in parallel. Each project receives your full research income.</p>
+        <h3>Roadmap <span>/</span> NATO</h3>
+        <p>NATO is a preview in this build. We plan to add full NATO diplomacy and warfare at release, once testing of the core campaign mechanics is complete.</p>
+      </div>
+    </section>
+    <section id="feedback" class="band">
+      <div class="wrap section two">
+        <div>
+          <div class="eyebrow"><i></i>Playtest team</div>
+          <h2>Send feedback</h2>
+          <p>Found a bug or a balance issue? Tell us which side you played and what happened. Leave out personal details, invitation codes and raw logs.</p>
+          <p>This form prepares a private email on your device. Review it in your mail app and press Send there. The site does not store your message.</p>
+          <a class="inline" href="mailto:EasternFront2022@gmail.com">EasternFront2022@gmail.com <svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <form id="report" hidden autocomplete="off">
+          <div class="pair">
+            <label>Topic<select id="topic"><option>Bug report</option><option>Game balance</option><option>Feature idea</option><option>Installation</option><option>Other feedback</option></select></label>
+            <label>Mode<select id="mode"><option>Solo</option><option>Co-op host</option><option>Co-op guest</option><option>Before starting</option></select></label>
+          </div>
+          <label>Summary<input type="text" id="subject" required maxlength="90" placeholder="What should we look at?"></label>
+          <label>Details<textarea id="message" rows="5" required maxlength="2500" placeholder="Include the turn, sector, steps to reproduce and what you expected."></textarea></label>
+          <div class="actions">
+            <button type="submit" class="primary"><svg aria-hidden="true"><use href="#envelope"/></svg>Open email draft</button>
+            <button type="button" class="outline" id="copy">Copy report</button>
+          </div>
+          <p class="notice" role="status" id="status">No email app? Copy the report into your webmail.</p>
+          <label id="manual" hidden>Copy the text below<textarea rows="6" readonly id="plain"></textarea></label>
+          <details><summary>Attach a battle report</summary><p>In Eastern Front, go to <strong>Journal → After-action reports → Share report</strong>. Select <strong>Save JSON</strong>, review the file and attach it in your mail app if you wish. Only solo players and hosts can export a report.</p></details>
+        </form>
+        <noscript>Email the team with your build number, game mode, a short summary and steps to reproduce the issue.</noscript>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div><a class="brand" href="#top"><img src="assets/badge.svg" width="29" height="32" alt="">Eastern Front</a><p>An independent community mod for Gates of Hell.</p></div>
+    <div class="footnote">Map data from <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) and <a href="https://www.naturalearthdata.com/">Natural Earth</a>, adapted for play.<br>Barlow Condensed · <a href="assets/Barlow-OFL.txt">Font license</a> · <a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
