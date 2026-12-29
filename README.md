@@ -1,0 +1,21 @@
+# Eastern Front
+
+Plan a turn-based campaign in Eastern Front and command its battles in **Call to Arms – Gates of Hell: Ostfront**. Lead Ukraine or Russia alone or share command with a second player. Your surviving formations and captured vehicles return to the campaign.
+
+**[Campaign website](https://sleepysnail01.github.io/eastern-front/)**  ·  **[Download the Windows playtest](https://github.com/SleepySnail01/eastern-front/releases)**  ·  **[Installation guide](https://sleepysnail01.github.io/eastern-front/#install)**  ·  **[Private feedback](https://sleepysnail01.github.io/eastern-front/#feedback)**
+
+## Get started
+
+1. In **Releases → Assets**, choose the **Windows-x64.zip** file and its SHA-256 checksum. The green Code menu and the automatic source archives only download this website.
+2. Verify the unsigned playtest archive. Extract the entire folder and open `START-HERE.txt`. You need Windows x64, Microsoft Edge WebView2 Runtime and Gates of Hell 1.068.0 or 1.069.0 on Steam.
+3. Run Gates of Hell once, then close the game and editor. Install [West-81](https://steamcommunity.com/sharedfiles/filedetails/?id=2897299509) and [Code-X](https://steamcommunity.com/sharedfiles/filedetails/?id=3261086933) in the same Steam library as the game.
+4. Open `EasternFront.exe` and select your game profile in **Connection**. Install or update the local mod. Use **West-81 → Code-X → eastern_front**. Keep Code:X AI Overhaul and the standalone Szumowo mod disabled.
+5. Start a fresh Operational map campaign. Finish any pending battle in its original build first. For co-op, both players need matching files. The guest should use **Sync and verify** before each battle.
+
+NATO is available as a preview. Full NATO diplomacy and warfare are planned after testing the core mechanics.
+
+## Playtest feedback
+
+Send a private email to [EasternFront2022@gmail.com](mailto:EasternFront2022@gmail.com). Include the version, mode and steps to reproduce the issue. Leave out personal data, unedited logs and invitation codes. The campaign sends no reports automatically.
+
+This repository hosts the public site and Windows releases for an independent community project. The base game and its Workshop dependencies are separate downloads. See the included `CREDITS.md` and `licenses` directory for credits and notices.
