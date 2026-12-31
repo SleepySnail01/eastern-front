@@ -62,6 +62,7 @@ viewer.addEventListener('click', e => { if (e.target === viewer) viewer.close();
 
 const form = byId('report');
 const email = 'EasternFront2022@gmail.com';
+const buildVersion = document.querySelector('.version').textContent.trim().replace(/^v/, '');
 const statusLine = byId('status');
 function prepare() {
   for (const id of ['subject', 'message']) {
@@ -69,8 +70,8 @@ function prepare() {
     field.setCustomValidity(field.value.trim() ? '' : 'Please fill out this field.');
   }
   if (!form.reportValidity()) return;
-  const title = '[Eastern Front 0.21.0] ' + byId('topic').value + ' — ' + byId('subject').value.trim();
-  const body = ['Build 0.21.0 · Windows x64', 'Mode: ' + byId('mode').value, '', byId('message').value.trim()].join('\n').replace(/\r?\n/g, '\r\n');
+  const title = '[Eastern Front ' + buildVersion + '] ' + byId('topic').value + ' — ' + byId('subject').value.trim();
+  const body = ['Build ' + buildVersion + ' · Windows x64', 'Mode: ' + byId('mode').value, '', byId('message').value.trim()].join('\n').replace(/\r?\n/g, '\r\n');
   const encode = value => encodeURIComponent(value.toWellFormed ? value.toWellFormed() : value);
   return {
     text: title+'\n\n'+body,

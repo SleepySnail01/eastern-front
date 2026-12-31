@@ -10,7 +10,7 @@
   <meta name="description" content="Download the Eastern Front public playtest for Windows. Plan a campaign solo or in co-op, fight in Gates of Hell and bring survivors back to your brigades.">
   <link rel="canonical" href="https://sleepysnail01.github.io/eastern-front/">
   <meta property="og:url" content="https://sleepysnail01.github.io/eastern-front/">
-  <meta property="og:title" content="Eastern Front · Public playtest">
+  <meta property="og:title" content="Eastern Front · Public playtest 0.22.0">
   <meta property="og:type" content="website">
   <meta property="og:description" content="A persistent campaign for Call to Arms – Gates of Hell: Ostfront. Play solo or share command with a friend.">
   <meta property="og:image" content="https://sleepysnail01.github.io/eastern-front/assets/cover.jpg">
@@ -19,7 +19,7 @@
   <link rel="preload" href="assets/barlow-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/field.webp" as="image">
   <link rel="stylesheet" href="front.css">
-  <script src="front.js" defer></script>
+  <script src="front.js?v=0.22.0" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -45,14 +45,14 @@
     <section class="hero" aria-labelledby="title">
       <div class="landscape"></div>
       <div class="wrap">
-        <div class="eyebrow"><i></i>Public playtest <span class="version">v0.21.0</span></div>
+        <div class="eyebrow"><i></i>Public playtest <span class="version">v0.22.0</span></div>
         <h1 id="title">Eastern<br>Front</h1>
         <p>A turn-based campaign for <strong>Call to Arms – Gates of Hell: Ostfront</strong>. Lead your brigades solo or share command in two-player co-op.</p>
         <div class="actions">
-          <a class="primary" id="get-build" href="https://github.com/SleepySnail01/eastern-front/releases/download/v0.21.0/Eastern-Front-0.21.0-Windows-x64.zip"><svg aria-hidden="true"><use href="#download"/></svg>Download for Windows</a>
+          <a class="primary" id="get-build" href="https://github.com/SleepySnail01/eastern-front/releases/download/v0.22.0/Eastern-Front-0.22.0-Windows-x64.zip"><svg aria-hidden="true"><use href="#download"/></svg>Download for Windows</a>
           <a class="outline" href="#install">Install guide <svg aria-hidden="true"><use href="#next"/></svg></a>
         </div>
-        <p class="meta">Windows x64 <b>·</b> 129 MB <b>·</b> <a href="https://github.com/SleepySnail01/eastern-front/releases/download/v0.21.0/Eastern-Front-0.21.0-Windows-x64.zip.sha256" aria-label="Download SHA-256 checksum">SHA-256</a></p>
+        <p class="meta">Windows x64 <b>·</b> 131 MB <b>·</b> <a href="https://github.com/SleepySnail01/eastern-front/releases/download/v0.22.0/Eastern-Front-0.22.0-Windows-x64.zip.sha256" aria-label="Download SHA-256 checksum">SHA-256</a></p>
       </div>
     </section>
     <section id="campaign" class="wrap section gallery" aria-labelledby="tour">
@@ -73,7 +73,7 @@
           <img id="shot" src="assets/campaign.webp" width="1366" height="768" alt="A mechanized brigade selected on the operational map near Pokrovsk">
           <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
         </a>
-        <figcaption><span id="caption" aria-live="polite">Coordinate brigades across 120 sectors. Choose who leads the attack and who stays behind.</span><small>Public playtest · 0.21.0</small></figcaption>
+        <figcaption><span id="caption" aria-live="polite">Coordinate brigades across 120 sectors. Choose who leads the attack and who stays behind.</span><small>Earlier playtest</small></figcaption>
       </figure>
       <dialog id="viewer" aria-label="Expanded screenshot"><button type="button" aria-label="Close screenshot" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button><img alt="" id="big-shot"></dialog>
     </section>
@@ -82,7 +82,8 @@
         <div>
           <div class="eyebrow"><i></i>First launch</div>
           <h2>Installation</h2>
-          <p>Use a fresh campaign for this playtest. Finish and import any pending battle in the version that exported it.</p>
+          <p><strong>Before updating,</strong> finish and import any pending battle in the build that exported it. Co-op guests must disconnect in that build before either player switches versions.</p>
+          <p>We recommend a fresh campaign to try the new starting roster and industrial objectives.</p>
           <div class="requirements">
             <h3>Required Workshop items</h3>
             <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2897299509">West-81 <svg aria-hidden="true"><use href="#out"/></svg></a>
@@ -102,9 +103,9 @@
           </details>
           <details><summary><small>02</small>Verify and extract the ZIP</summary>
             <p>Get the <a href="#get-build">Windows archive</a>. This playtest build is unsigned. Check the SHA-256 before running it. In PowerShell, open your download folder and run</p>
-            <code>Get-FileHash .\Eastern-Front-0.21.0-Windows-x64.zip -Algorithm SHA256</code>
+            <code>Get-FileHash .\Eastern-Front-0.22.0-Windows-x64.zip -Algorithm SHA256</code>
             <p>Compare the result with this checksum. Letter case does not matter.</p>
-            <code class="digest">e2780143e63c804d3117d7c623beff489504a2e7b2de8cb1c9e0a5778b6aca73</code>
+            <code class="digest">2215e08a593edfcb1b6d6e8e9732e22b1fa3a0c8989ccc592bfb29d4b9bb4c4b</code>
             <p>If it matches, extract the entire ZIP into a new folder. Read <strong>START-HERE.txt</strong> and run <strong>EasternFront.exe</strong>.</p>
           </details>
           <details><summary><small>03</small>Connect your profile</summary>
@@ -129,18 +130,21 @@
         </div>
       </div>
     </section>
-    <section id="updates" class="wrap section two">
+    <section id="updates" class="wrap section two" aria-labelledby="v0.22.0">
       <div>
         <div class="eyebrow"><i></i>Changelog</div>
-        <h2>Playtest 0.21.0</h2>
-        <p>Each committed AI formation can deploy once. Watch how often infantry, armour and artillery arrive together. Mission garrisons still have a separate roster.</p>
+        <h2 id="v0.22.0">Playtest 0.22.0</h2>
+        <p>Explore the new terrain textures and brigade markers. The map has 23 industrial districts. See the ones you control under <strong>Resources → Regional industry</strong>. Choose a High Command objective and hold the site with a supplied line brigade for two consecutive turns.</p>
+        <p><a class="inline" href="https://github.com/SleepySnail01/eastern-front/releases/tag/v0.22.0">Release notes <svg aria-hidden="true"><use href="#out"/></svg></a></p>
         <a class="inline" href="https://github.com/SleepySnail01/eastern-front/releases">All releases <svg aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <div class="notes">
-        <h3>Economy and research</h3>
-        <p>Every faction receives a 75% bonus to Materials income. You can run three ground projects and two air projects in parallel. Each project receives your full research income.</p>
-        <h3>Roadmap <span>/</span> NATO</h3>
-        <p>NATO is a preview in this build. We plan to add full NATO diplomacy and warfare at release, once testing of the core campaign mechanics is complete.</p>
+        <h3>Campaign AI</h3>
+        <p>AI commanders plan across several turns, protect supply routes and coordinate attacks. After capturing a town they can keep the last defender in place until relief arrives.</p>
+        <h3>Roster <span>/</span> NATO</h3>
+        <p>Revised research requirements restore 82 formations to the starting pool. NATO gains seven cards and remains a preview. Full NATO diplomacy and warfare are planned after testing the core mechanics.</p>
+        <h3>Conquest compatibility</h3>
+        <p>This build updates BMP-3 and T-64BV 2017 hit detection. With Russian Advanced Vehicles enabled, it also updates direct-control optics and keeps the pack’s weapons alongside current Code:X missile behavior.</p>
       </div>
     </section>
     <section id="feedback" class="band">
@@ -148,7 +152,7 @@
         <div>
           <div class="eyebrow"><i></i>Playtest team</div>
           <h2>Send feedback</h2>
-          <p>Found a bug or a balance issue? Tell us which side you played and what happened. Leave out personal details, invitation codes and raw logs.</p>
+          <p>For battle issues, include the map, your side, the units involved and any optional mods. Leave out personal details, invitation codes and raw logs.</p>
           <p>This form prepares a private email on your device. Review it in your mail app and press Send there. The site does not store your message.</p>
           <a class="inline" href="mailto:EasternFront2022@gmail.com">EasternFront2022@gmail.com <svg aria-hidden="true"><use href="#out"/></svg></a>
         </div>
